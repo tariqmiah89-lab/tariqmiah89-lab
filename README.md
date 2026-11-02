@@ -4,7 +4,7 @@
 
 I turn messy data into clear insights that help businesses make better decisions. I'm looking for **graduate / junior data analyst roles** in the UK.
 
-📍 London, UK  |  📧 [Tariqmiah89@gmail.com](mailto:Tariqmiah89@gmail.com)  |  💼 [LinkedIn](https://linkedin.com/in/YOUR-LINKEDIN)
+📍 London, UK  |  📧 [Tariqmiah89@gmail.com](mailto:Tariqmiah89@gmail.com)  |  💼 [LinkedIn](https://www.linkedin.com/in/tariq-miah-4b0523239/)
 
 ---
 
@@ -44,13 +44,13 @@ I turn messy data into clear insights that help businesses make better decisions
 
 ## 🎓 Education
 
-**BSc [Your Degree], Queen Mary University of London** – Expected [Year]
-Relevant modules: Audit & Assurance, [add others: statistics, accounting, business analytics]
+**BSc [Accounting and Mangement], Queen Mary University of London** – Expected [Year]
+Relevant modules: Audit & Assurance, [Tax, accounting, business analytics]
 
 ## 💼 Experience
 
-**[Job Title]**, [Company] – [Dates]
-- [Result you achieved] by [what you did], measured by [metric]
+**[Sales colleague]**, [Currys] – [2023-present]
+- [40% target reached] by [made sure to explain the insurance benefits and how it helps them], measured by [kpi]
 
 ---
 
