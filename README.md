@@ -44,7 +44,7 @@ I turn messy data into clear insights that help businesses make better decisions
 
 ## 🎓 Education
 
-**BSc [Accounting and Mangement], Queen Mary University of London** – Expected [Year]
+**BSc [Accounting and Mangement], Queen Mary University of London** – Expected [2027]
 Relevant modules: Audit & Assurance, [Tax, accounting, business analytics]
 
 ## 💼 Experience
