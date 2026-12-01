@@ -10,15 +10,8 @@ I turn messy data into clear insights that help businesses make better decisions
 
 ## 🛠️ Skills
 
-![SQL](https://shields.io)
-![Python](https://shields.io)
-![Pandas](https://shields.io)
-![scikit-learn](https://shields.io)
-![Matplotlib](https://shields.io)
-![Jupyter](https://shields.io)
-![Excel](https://shields.io)
-![Power BI](https://shields.io)
-![Git](https://shields.io)
+`SQL` · `Python` · `Pandas` · `scikit-learn` · `Matplotlib` · `Jupyter` · `Microsoft Excel` · `Power BI` · `Git`
+
 
 - **Data cleaning & wrangling:** duplicates, missing values, inconsistent text, joins
 - **SQL:** CTEs, window functions (`LAG`, `RANK`, `NTILE`), cohort and RFM analysis
