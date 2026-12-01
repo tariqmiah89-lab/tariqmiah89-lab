@@ -42,18 +42,15 @@ I turn messy data into clear insights that help businesses make better decisions
 
 ---
 
-## 🎓 Education
+### 🎓 Education
+**BSc Accounting and Management**, Queen Mary University of London — Expected 2027  
+*Relevant Modules:* Advanced Management Accounting, Risk Management, Principles of Assurance & Audit, Quantitative Methods
 
-**BSc [Accounting and Mangement], Queen Mary University of London** – Expected [2027]
-Relevant modules: Audit & Assurance, [Tax, accounting, business analytics]
+### 💼 Experience
+**Sales Colleague**, Currys — *London* (Oct 2023 – Present)
+* Consistently exceeded store KPI targets, achieving a ~40% care-plan attachment rate against a 33% benchmark by tailoring product and insurance recommendations to customer needs.
+* Guided customers through Creation Finance and Buy Now Pay Later (BNPL) applications in high-volume departments.
 
-## 💼 Experience
+### 📫 Let's Connect
+Open to 2027 Graduate & Entry-Level Data Analyst roles in London. Feel free to email me at **Tariqmiah89@gmail.com**.
 
-**[Sales colleague]**, [Currys] – [2023-present]
-- [40% target reached] by [made sure to explain the insurance benefits and how it helps them], measured by [kpi]
-
----
-
-## 📬 Let's connect
-
-Open to graduate data analyst, business analyst and reporting analyst roles. Feel free to email me at **Tariqmiah89@gmail.com**.
